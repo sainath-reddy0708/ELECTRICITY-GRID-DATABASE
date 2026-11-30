@@ -1,0 +1,4 @@
+plant_id,plant_name,location,energy_source,capacity_mw
+1,Thermal Plant,Kurnool,Thermal,500
+2,Solar Plant,Anantapur,Solar,250
+3,Hydro Plant,Srisailam,Hydro,400
