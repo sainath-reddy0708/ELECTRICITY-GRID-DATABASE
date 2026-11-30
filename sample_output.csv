@@ -1,0 +1,4 @@
+plant_id,plant_name,energy_source,capacity_mw
+1,Thermal Plant,Thermal,500.00
+2,Solar Plant,Solar,250.00
+3,Hydro Plant,Hydro,400.00
